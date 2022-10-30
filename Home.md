@@ -2,6 +2,6 @@ The Game is a simple Pong Game, hit the ball pass the opposing player's paddle t
 
 You Can Choose To Use WASD Or The Arrow Keys to move your paddle.
 
-Variables for the color change for when the match is changed, Controls, Username, Rounds, Ball Properties, Paddle Properties And Canvas Properties.
+Variables used for the color change for when the match is changed, Controls, Username, Rounds, Ball Properties, Paddle Properties And Canvas Properties.
 
-
+Functions Used For Text Properties, and within Variable Code.
