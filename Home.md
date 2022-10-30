@@ -5,3 +5,5 @@ You Can Choose To Use WASD Or The Arrow Keys to move your paddle.
 Variables used for the color change for when the match is changed, Controls, Username, Rounds, Ball Properties, Paddle Properties And Canvas Properties.
 
 Functions Used For Text Properties, and within Variable Code.
+
+Arrays in 'Colors' Variable
