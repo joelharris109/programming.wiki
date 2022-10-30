@@ -1,0 +1,5 @@
+The Game is a simple Pong Game, hit the ball pass the opposing player's paddle to gain points, 5 points to win the round.
+
+You Can Choose To Use WASD Or The Arrow Keys.
+
+
