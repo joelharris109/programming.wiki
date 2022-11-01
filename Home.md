@@ -7,3 +7,9 @@ Variables used for the color change for when the match is changed, Controls, Use
 Functions Used For Text Properties, and within Variable Code.
 
 Arrays in 'Colors' Variable
+
+**Relevant Implications**
+
+Intellectual Property - Copyright, Creative Commons, Public domain, attribution, own work.
+
+Accessibility - Old Browsers, Visually Impaired Users, Smaller Screens, Slow Connection.
