@@ -8,6 +8,8 @@ Functions Used For Text Properties, and within Variable Code, some of them will 
 
 Arrays in 'Colors' Variable
 
+Base code from codepen.io
+
 **Relevant Implications**
 
 Intellectual Property - Copyright, Creative Commons, Public domain, attribution, own work.
