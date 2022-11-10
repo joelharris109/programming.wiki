@@ -10,6 +10,10 @@ Arrays in 'Colors' Variable
 
 Base code from codepen.io
 
+![Screenshot 2022-11-11 083748](https://user-images.githubusercontent.com/102930955/201190160-faaca1ef-bcce-488f-99b6-50354d8066fa.png)
+
+There is a few errors in the code, but none of them affect the actual gameplay.
+
 **Relevant Implications**
 
 Intellectual Property - Copyright, Creative Commons, Public domain, attribution, own work.
